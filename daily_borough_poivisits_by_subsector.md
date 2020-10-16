@@ -10,5 +10,5 @@ Contains the number of visits to POIs in a given NAICS subsector
 | poi_cbg | `int` | borocode | 1 | Borough for the aggregate data |
 | poi_cbg | `int` | fips_county | 36061 | Borough for the aggregate data |
 | date_range_start / date_range_end  | `YYYY-MM-DD`    | date             | 2020-08-12    | Day of the week |
-| naics_code           | `text`    |  subsector            |  611  | NAICS 3-digit sector code |
-| visits_by_day       | `int`    | total_visits             | 100     | Number of visits made to POIs in that sector |
+| naics_code           | `text`    |  subsector            |  611  | NAICS 3-digit subsector code |
+| visits_by_day       | `int`    | total_visits             | 100     | Number of visits made to POIs in that subsector |
