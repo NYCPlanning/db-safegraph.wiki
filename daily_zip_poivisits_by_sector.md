@@ -1,6 +1,7 @@
 ## poi/daily_zip_poivisits_by_sector 
 
-Aggregate daily data with visits for points of interests within NYC by NAICS sector
+Contains the number of visits to POIs in a given NAICS sector
+   per day. The data is aggregated to the zipcode level.
 
 | Input field name | Data Type   | Output field name | Output example | Description |
 |------------------|-------------|-------------------|----------------|----------------|
