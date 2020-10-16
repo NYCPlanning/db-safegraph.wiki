@@ -1,6 +1,6 @@
 ## poi/daily_borough_poivisits_by_subsector 
 
-Aggregate daily data with visits for points of interests within NYC by NAICS sector
+Aggregate daily data with visits for points of interests within NYC by NAICS subsector
 
 | Input field name | Data Type   | Output field name | Output example | Description |
 |------------------|-------------|-------------------|----------------|----------------|
