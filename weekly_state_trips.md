@@ -4,8 +4,9 @@ Output the number of trips between NYC and each state.
 
 | Input field name | Data Type   | Output field name | Output example | Description |
 |------------------|-------------|-------------------|----------------|----------------|
-| date              | `IYYY-IW`    | year_week               | 2020-30    | The week of the year and the year |
-| -              | `text`    | state             | 06    | Two character FIPS code of the state that is either an origin or destination of a trip to or from NYC |
-|-              | `numeric`    | to_nyc               | 100    | The number of trips coming into NYC from the given state |
-|-         | `numeric`    | from_nyc              | 500     | The number of trips going out of NYC to the given state |
-| -              | `numeric`    | net_nyc             | -400    | The net number of trips between NYC and the given state for the week |
+| date              | `IYYY-IW`    | year_week               | 2020-30    | Week of the year and the year |
+|-              | `text`    | origin               | NYC   | Origin state fips or NYC |
+|-         | `text`    | destination               | 01     | Destination state fips or NYC |
+| -              | `numeric`    | weekday_trips               | 100    | Number of trips made from origin county to destination county on the weekdays |
+| -              | `numeric`    | weekend_trips               | 50    | Number of trips made from origin county to destination county on the weekend |
+| -              | `numeric`    | all_trips               | 150    | Total number of trips made from origin county to destination county for the given week |
