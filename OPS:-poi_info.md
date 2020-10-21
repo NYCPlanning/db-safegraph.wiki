@@ -5,7 +5,6 @@ Contains information for POIs coming from the core_poi safegraph dataset. Also c
 | Input field name | Data Type   | Output field name | Output example | Description |
 |------------------|-------------|-------------------|----------------|----------------|
 | safegraph_place_id              | `text`    |       safegraph_place_id          |  sg:a09007d34fce49208fcb8287d31d6ae9	  | Unique Safegraph ID |
-| location_name | `text` | poi | Hospital For Special Surgery | Name of the POI |
 | naics_code | `text` | naics_code | 446110 | 6-digit NAICS industry code |
 | top_category | `text` | top_category | Health and Personal Care Stores | The label associated with the first 4 digits of the POI’s NAICS category |
 | sub_category | `text` | sub_category | Pharmacies and Drug Stores | The label associated with all 6 digits of the POI’s NAICS category |
