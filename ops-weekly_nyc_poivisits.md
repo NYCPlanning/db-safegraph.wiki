@@ -1,1 +1,0 @@
-Simplified version of poi/weekly_nyc_poivitits
