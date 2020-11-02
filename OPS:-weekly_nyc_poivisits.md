@@ -17,6 +17,6 @@ Weekly visit count for points of interests within NYC. Simplified version of poi
 | visits_by_day     | `int`    | min_visits_per_day          | 0    | Minimum daily visits within the week |
 | visits_by_each_hour     | `int`    | max_visits_per_hour          | 10    | Maximum visits in an hour within the week |
 | visits_by_each_hour     | `int`    | min_visits_per_hour          | 0    | Minimum visits in an hour within the week |
-| median_dwell     | `numeric`    | median_dwell          | 0    | Median dwell time for a visit |
+| median_dwell     | `numeric`    | median_dwell          | 38.0    | Median dwell time for a visit |
 
 
