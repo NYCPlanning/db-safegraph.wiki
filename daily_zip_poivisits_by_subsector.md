@@ -1,4 +1,4 @@
-## poi/daily_zip_poivisits_by_sector 
+## poi/daily_zip_poivisits_by_subsector 
 
 Contains the number of visits to POIs in a given NAICS subsector
    per day. The data is aggregated to the zipcode level.
